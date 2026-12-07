@@ -3509,15 +3509,17 @@ wheels = [
 
 [[package]]
 name = "sphinx-mounts"
-version = "0.2.0"
+version = "0.5.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
+    { name = "docutils" },
     { name = "ignore-python" },
     { name = "sphinx" },
+    { name = "ub-project" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/ed/06/85e09e90824dbf9b81c4f60fe156855d13249c1f1f7b208452b75d8fdc34/sphinx_mounts-0.2.0.tar.gz", hash = "sha256:7c19e867b463bccbff35281e2c6c20dfaa75d4fa88eef6abe97c9c371df6914b", size = 98441, upload-time = "2026-08-27T11:42:44.383Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/7f/08/e909849e410bbaa872df25c671c036ebdb264c293403991c7d517631d337/sphinx_mounts-0.5.0.tar.gz", hash = "sha256:434401cd6824797437fa47fbd4b73ffb75cc7f7d96480f81ea48cbc96e56160e", size = 102418, upload-time = "2026-12-07T10:30:26.645Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/c4/4c/c92fe023dec5204dae85690fc110b47d0c6a0fe9e57c2f8b8d82228ef168/sphinx_mounts-0.2.0-py3-none-any.whl", hash = "sha256:9e43cba60834bb648a7d3f0f43bb3fbbf9743e69933a89081a90a30d6d42d230", size = 100201, upload-time = "2026-08-27T11:42:43.045Z" },
+    { url = "https://files.pythonhosted.org/packages/92/95/fae33188ed4c64b95e1b56aff3adffff37d808ac294cd601c90d6427c376/sphinx_mounts-0.5.0-py3-none-any.whl", hash = "sha256:31680ef3c90ebaa20765c8d16e9329b940ec41d96658e300bb837388e68230c5", size = 105492, upload-time = "2026-12-07T10:30:25.78Z" },
 ]
 
 [[package]]
@@ -3829,7 +3831,7 @@ requires-dist = [
     { name = "sphinx-design", specifier = ">=0.6,<1" },
     { name = "sphinx-gallery", specifier = ">=0.21,<1" },
     { name = "sphinx-llm", specifier = ">=1,<2" },
-    { name = "sphinx-mounts", specifier = ">=0.2,<0.3" },
+    { name = "sphinx-mounts", specifier = ">=0.5,<0.6" },
     { name = "sphinx-needs", specifier = ">=8.4,<9" },
     { name = "sphinx-simplepdf", specifier = ">=1.7,<2" },
     { name = "sphinx-test-reports", specifier = ">=1.4,<2" },
@@ -4224,6 +4226,18 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/a3/26/b09b8010994eccc3c09092e6b34058f36a460eea2d4c3e8b910c695975a0/typing_inspection-0.4.4.tar.gz", hash = "sha256:547274fa6b0a561ccf549cc9524b999a578e737d015d8709d021f9d0d13bea47", size = 76928, upload-time = "2026-08-12T12:37:25.997Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/67/81/4add07e5172b7ac40d8ed5ff580409a7801a4fe26d529bdd915401dabfbe/typing_inspection-0.4.4-py3-none-any.whl", hash = "sha256:65b8397ba37ccbce054456aaccddfc91e6e3083c92824df348d96ca832f3f147", size = 14750, upload-time = "2026-08-12T12:37:24.648Z" },
+]
+
+[[package]]
+name = "ub-project"
+version = "1.4.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "tomli", marker = "python_full_version < '3.15'" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/52/d3/9419628c01657d6a9786c531a554c8cb38ba967d9184709f8f57ad43b647/ub_project-1.4.0.tar.gz", hash = "sha256:e2681d017ea3f6e866ab817d3099d1c80f75a632166c207a7ddd664de917be90", size = 24771, upload-time = "2026-12-07T10:02:51.649Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/18/7a/ecfb89f04fe545b91c8cb409a1a7f155fedf30cedb514a8ceab2e66266da/ub_project-1.4.0-py3-none-any.whl", hash = "sha256:471b79c7ab3f2b1ab35f527b6396d1f15936a6a25222b778e63afbc1deb42709", size = 26905, upload-time = "2026-12-07T10:02:50.746Z" },
 ]
 
 [[package]]
